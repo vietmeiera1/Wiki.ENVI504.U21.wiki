@@ -2,7 +2,7 @@ Welcome to the Wiki.ENVI504.U21 wiki! <br> This WIKI will be used for Summer 202
 <br> <br>
 
 <u><b>6/24/21</u></b> <br>
-<b>Class Notes: </b><br>
+<b>Class Notes: </b>
 + Add dmkahler to depository <br>
 + Address comments on Wiki, promptly <br>
 + Data  project will analyze the data (mean, st. dev., etc.), also include visualization of the data, linear model (eg trendline)<br>
